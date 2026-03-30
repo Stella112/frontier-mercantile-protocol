@@ -1,12 +1,12 @@
-# 🌌 Frontier Mercantile Protocol: Obsidian Terminal
+#  Frontier Mercantile Protocol: Obsidian Terminal
 
 **The Trustless Bounty Board for EVE Frontier // Power by Sui Network**
 
-## 🎯 Project Overview
+##  Project Overview
 
 The **Frontier Mercantile Protocol (FMP)** is a decentralized bounty and escrow system designed for the next generation of EVE Frontier pilots. Built for the **EVE Frontier x Sui Network Hackathon**, it provides a high-fidelity "Obsidian Terminal" interface where pilots can discover, accept, and claim bounties for Smart Assembly destruction with zero-trust verification.
 
-### 🚀 Key Features
+###  Key Features
 
 *   **Obsidian CRT Interface**: A premium, retro-cyberpunk UI built with React and Framer Motion, featuring scanline effects, glowing monitors, and smooth terminal animations.
 *   **Sui Blockchain Escrow**: Integrated Move smart contracts that handle the trustless locking of SUI rewards. Funds are only released upon verifiable proof of target destruction.
@@ -27,7 +27,7 @@ The **Frontier Mercantile Protocol (FMP)** is a decentralized bounty and escrow 
 *   **Contracts**: `eve_escrow` (Custom Move Package).
 *   **Deployment**: Vercel.
 
-## 🕹️ Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -51,7 +51,7 @@ The **Frontier Mercantile Protocol (FMP)** is a decentralized bounty and escrow 
    ```
 4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## 🧠 How It Works (The Escrow Flow)
+##  How It Works (The Escrow Flow)
 
 1.  **Aligned Authentication**: Connect your Sui Wallet to the Obsidian Terminal.
 2.  **Contract Acceptance**: Choose an open bounty. Upon clicking "Accept," the terminal initiates a Move call to the `accept_bounty` function.
