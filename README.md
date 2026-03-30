@@ -13,6 +13,13 @@ The **Frontier Mercantile Protocol (FMP)** is a decentralized bounty and escrow 
 *   **EVE World API Integration**: Real-time (simulated) querying of Smart Assembly states to verify contract completion before payouts are triggered.
 *   **Pilot History**: On-chain tracking of successfully claimed contracts and historical performance.
 
+## 🔗 Deployments
+
+### Sui Testnet
+*   **Package ID**: `0x387e3964d3d34a6bec9806c3fca01e2d6d429b396be69805e37aac5e9fd5c8c5`
+*   **Module**: `escrow`
+*   **Explorer**: [View on Suiscan](https://suiscan.xyz/testnet/object/0x387e3964d3d34a6bec9806c3fca01e2d6d429b396be69805e37aac5e9fd5c8c5)
+
 ## 🛠️ Tech Stack
 
 *   **Frontend**: Next.js 15+, Framer Motion, Lucide React.
